@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payo MFS</title>
+    <!-- //================================ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- //========================== -->
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+  <body>
+    <div class="text-center">
+      <div class="mockup-phone bg-white border-[#ff8938] h-210 max-w-112.5">
+        <div class="mockup-phone-camera"></div>
+        <div class="mockup-phone-display">
+          <!-- Login Page Start -->
+          <div class="hero min-h-screen" id="loginPage">
+            <div class="card bg-white w-full max-w-100 shadow-2xl rounded-2xl">
+              <div class="card-body">
+                <fieldset class="fieldset">
+                  <label
+                    class="label text-blck font-medium text-[18px] leading-5 font-outfit"
+                    >Mobile Number</label
+                  >
+                  <input
+                    id="nmber"
+                    class="border outline-none text-black py-4 bg-gray-100 rounded-4xl pl-5 font-light text-[18px]"
+                    type="text"
+                    class="input"
+                    placeholder="Enter Your Number"
+                  />
+                  <label
+                    class="label text-blck font-medium text-[18px] leading-5 font-outfit"
+                    >4 Digit Pin</label
+                  >
+                  <input
+                    id="pin"
+                    class="border outline-none text-black py-4 bg-gray-100 rounded-4xl pl-5 font-light text-[18px]"
+                    type="password"
+                    class="input"
+                    placeholder="Enter 4 Digit Pin"
+                  />
+                  <button
+                    id="loginBtn"
+                    class="btn border-none bg-[#0874F2] text-white font-semibold text-[20px] leading-5 font-outfit rounded-4xl mt-4"
+                  >
+                    Login
+                  </button>
+                </fieldset>
+                <div id="errorAl" class="error hidden">
+                  <div role="alert" class="alert alert-error">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-6 w-6 shrink-0 stroke-current"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    <span>Error! Your Information Doesn't Match</span>
+                  </div>
+                </div>
+                <div id="sucses" class="error hidden">
+                  <div role="alert" class="alert alert-success">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-6 w-6 shrink-0 stroke-current"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    <span>Your purchase has been confirmed!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Login Page End -->
+          <!-- Add or Cash Out Page Start -->
+          <div class="hero min-h-screen py-52 hidden" id="addPage">
+            <div class="card bg-white w-full max-w-100 shadow-2xl rounded-2xl">
+              <h3 class="text-blck font-bold text-[22px]">Available Balance: -999999999999999</h3>
+              <div class="card-body">
+                <button class="btn btn-primary">Add Money</button>
+                <button class="btn btn-accent">Cash Out</button>
+                <fieldset class="fieldset"> 
+                  <label
+                    class="label text-blck font-medium text-[18px] leading-5 font-outfit"
+                    >Enter Amount</label
+                  >
+                  <input
+                    id="secNmber"
+                    class="border outline-none text-black py-4 bg-gray-100 rounded-4xl pl-5 font-light text-[18px]"
+                    type="text"
+                    class="input"
+                    placeholder="Enter Amount"
+                  />
+                  <label
+                    class="label text-blck font-medium text-[18px] leading-5 font-outfit"
+                    >Enter Your 4 Digit Pin</label
+                  >
+                  <input
+                    id="secPin"
+                    class="border outline-none text-black py-4 bg-gray-100 rounded-4xl pl-5 font-light text-[18px]"
+                    type="password"
+                    class="input"
+                    placeholder="Enter 4 Digit Pin"
+                  />
+                  <button
+                    id="secBtn"
+                    class="btn border-none bg-[#0874F2] text-white font-semibold text-[20px] leading-5 font-outfit rounded-4xl mt-4"
+                  >
+                    Add Money
+                  </button>
+                </fieldset>
+                <div id="secsucses" class="error hidden">
+                  <div role="alert" class="alert alert-success">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-6 w-6 shrink-0 stroke-current"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    <span>Your purchase has been confirmed!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Add or Cash Out Page End -->
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

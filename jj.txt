@@ -1,0 +1,54 @@
+<div class="hero min-h-screen hidden" id="addPage">
+            <div class="card bg-white w-full max-w-100 shadow-2xl rounded-2xl">
+              <div class="card-body">
+                <fieldset class="fieldset">
+                  <label
+                    class="label text-blck font-medium text-[18px] leading-5 font-outfit"
+                    >Enter Amount</label
+                  >
+                  <input
+                    id="secNmber"
+                    class="border outline-none text-black py-4 bg-gray-100 rounded-4xl pl-5 font-light text-[18px]"
+                    type="text"
+                    class="input"
+                    placeholder="Enter Amount"
+                  />
+                  <label
+                    class="label text-blck font-medium text-[18px] leading-5 font-outfit"
+                    >Enter Your 4 Digit Pin</label
+                  >
+                  <input
+                    id="secPin"
+                    class="border outline-none text-black py-4 bg-gray-100 rounded-4xl pl-5 font-light text-[18px]"
+                    type="password"
+                    class="input"
+                    placeholder="Enter 4 Digit Pin"
+                  />
+                  <button
+                    id="secBtn"
+                    class="btn border-none bg-[#0874F2] text-white font-semibold text-[20px] leading-5 font-outfit rounded-4xl mt-4"
+                  >
+                    Add Money
+                  </button>
+                </fieldset>
+                <div id="secsucses" class="error hidden">
+                  <div role="alert" class="alert alert-success">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-6 w-6 shrink-0 stroke-current"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                      />
+                    </svg>
+                    <span>Your purchase has been confirmed!</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>

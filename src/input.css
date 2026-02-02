@@ -1,0 +1,9 @@
+@import "tailwindcss"; 
+
+@plugin "daisyui";
+
+@theme {
+  --color-blck: #080808;
+  --font-outfit: "Outfit", sans-serif; 
+
+}
